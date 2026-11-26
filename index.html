@@ -1352,6 +1352,57 @@ const protocols = [
       }
     ]
   }
+  ,{
+    id:"hdd",title:"Hospital de Día Médico HG (9ª)",icon:"💉",color:"#1E6F5C",
+    subtitle:"Circuito del facultativo en HCIS: pedido, prescripción, seguimiento y alta · según el manual HCIS de HDD Médico HG v1.0 (16/10/2026)",
+    sections:[
+      {title:"Imprescindible",icon:"⚠️",pinned:true,items:[],
+        notes:[
+          "1 · Antes del pedido, registra diagnóstico y procedimiento en la historia clínica y pulsa Guardar. Así pasan al pedido y al CMBD.",
+          "2 · Prescribe con un protocolo de prescripción de Farmacia y pulsa «Terminar». Sin «Terminar» la prescripción no queda completada.",
+          "3 · En cada visita, comprueba en el Resumen HDD que quedan citas. Si no quedan, haz una prescripción nueva o amplía la actual.",
+          "4 · Cuando el paciente termine, da de alta el tratamiento (Dar de alta + motivo) para que no siga figurando como activo."
+        ]
+      },
+      {title:"Solicitud del tratamiento (facultativo)",icon:"📝",
+        items:[
+          {l:"1. Historia clínica",v:"Desde la agenda de citados, abre la historia, indica diagnóstico y procedimiento(s) y guarda"},
+          {l:"2. Crear pedido",v:"Favoritos → carpeta Hospital de día → desplegable HDD MÉDICO"},
+          {l:"3. Tratamiento",v:"En el árbol de pedidos, elige el grupo (por ejemplo, Biológicos intravenosos) y el tratamiento"},
+          {l:"4. Datos del pedido",v:"Motivo de solicitud y fecha de indicación",n:"La fecha de indicación es la de la primera sesión (inicio previsto del tratamiento)"},
+          {l:"5. Prescribir al aceptar",v:"Marca el check y pulsa Guardar: se abre la pantalla de prescripción"},
+          {l:"6. Prescripción",v:"Elige un protocolo de prescripción de Farmacia (recomendado) o busca el medicamento y completa dosis y frecuencia. Pulsa «Terminar»"}
+        ],
+        notes:[
+          "Tratamientos o procedimientos puntuales sin prescripción: basta con el pedido, sin marcar «Prescribir al aceptar». El administrativo cita la sesión.",
+          "El número de sesiones no se indica en el pedido: se genera una sesión por cada día con administración según la pauta. Por eso conviene prescribir con protocolos, que ya incluyen todas las administraciones."
+        ]
+      },
+      {title:"Seguimiento desde la historia clínica",icon:"🔎",
+        items:[
+          {l:"Solapa Tratamientos Hdd",v:"Lista los tratamientos de Hospital de Día del paciente: código, especialidad, programa, fecha, estado y tratamiento"},
+          {l:"Resumen HDD",v:"Tratamiento, ciclos, sesiones citadas y pendientes de citar, pedidos con resultados, prescripción y administraciones futuras con cita"},
+          {l:"Prescripción HDD",v:"Acceso directo para revisar, modificar o ampliar la prescripción (activa, futura y no farmacológica)"},
+          {l:"Finalizar el tratamiento",v:"Desde el Resumen HDD o desde la lista: selecciona el tratamiento → Dar de alta → motivo de finalización"}
+        ]
+      },
+      {title:"Qué hacen administrativo y enfermería",icon:"🔄",
+        subs:[
+          {title:"→ Administrativo de HDD",items:[
+            {l:"Citación",v:"Cita las sesiones desde la lista «HD MÉDICO HG Pendiente» y asigna sillón o cama"},
+            {l:"Estado",v:"El tratamiento se crea como Registrado y se activa al citarlo"},
+            {l:"Agenda abierta",v:"Solo se pueden citar las sesiones con agenda abierta. Mientras quede alguna sin citar, el tratamiento sigue en curso"},
+            {l:"Tratamiento asociado",v:"Cada cita debe llevar el tratamiento asociado. Si no, la administración no aparece en la hoja de enfermería",n:"También al reprogramar"}
+          ]},
+          {title:"→ Enfermería de HDD",items:[
+            {l:"Día de la cita",v:"Recepción del paciente y ubicación en sillón o cama desde el mapa del HDD"},
+            {l:"Paciente sin cita",v:"Se registra como captura urgente con el NHC"},
+            {l:"Sesión",v:"Valoración, registros de enfermería, administración según la hoja de administración y fin de sesión"}
+          ]}
+        ]
+      }
+    ]
+  }
 ];
 
 protocols.sort((a,b)=>a.title.localeCompare(b.title,'es'));
@@ -1359,7 +1410,7 @@ protocols.sort((a,b)=>a.title.localeCompare(b.title,'es'));
 const categories = [
   { id:'eeii',      label:'🦠 EEII / Microbiología',     ids:['endocarditis','daptomicina'] },
   { id:'espec',     label:'🔬 Especialidades externas',   ids:['genetica','oncologia','urologia'] },
-  { id:'gestion',   label:'🏥 Gestión hospitalaria',      ids:['ingresos','econsulta','hado'] },
+  { id:'gestion',   label:'🏥 Gestión hospitalaria',      ids:['ingresos','econsulta','hado','hdd'] },
   { id:'org',       label:'⚙️ Organización interna',      ids:['horarios','huelga'] },
   { id:'urgencias', label:'🚨 Urgencias y traslados',     ids:['fhcc','rabia','urgencias','traslados','traslados-cb-c3','noingreso'] }
 ];
