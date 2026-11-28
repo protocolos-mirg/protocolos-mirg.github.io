@@ -184,7 +184,7 @@ const protocols = [
     subtitle:"Gestión de ingresos a cargo del Servicio",
     sections:[
       {title:"Norma Fundamental",icon:"⚠️",pinned:true,items:[],
-        notes:["Todos los ingresos deben ser solicitados y gestionados a través de la Secretaría de Medicina Interna (HG13, HC3 o HT5).","NO contactar directamente con Control de Camas ni realizar ingresos sin conocimiento de la Secretaría."]
+        notes:["Solicitar y gestionar todos los ingresos a través de la Secretaría de Medicina Interna (HG13, HC3 o HT5).","No contactar con Control de Camas. No tramitar ningún ingreso sin conocimiento de la Secretaría."]
       },
       {title:"Ingreso Urgente Inmediato",icon:"🔴",tag:"URGENTE",tagC:"#C0392B",
         items:[
@@ -192,7 +192,7 @@ const protocols = [
           {l:"Momento",v:"Por la mañana"},
           {l:"Proceso",v:"Secretaría llama directamente a Gestión de Camas"}
         ],
-        notes:["Sin límite diario, pero siempre solicitar y registrar por Secretaría."]
+        notes:["Sin límite diario. Solicitar y registrar siempre por Secretaría."]
       },
       {title:"Ingreso Urgente Demorable",icon:"🟠",tag:"DEMORABLE",tagC:"#D4872E",
         items:[
@@ -241,7 +241,7 @@ const protocols = [
         ]
       },
       {title:"Hospitalización a Domicilio",icon:"🏠",
-        items:[{l:"Caso especial",v:"Susceptibles de HaD con impedimento no médico → trasladables"}],
+        items:[{l:"Caso especial",v:"Pacientes candidatos a HaD con impedimento no médico: se pueden trasladar"}],
         notes:["Requiere valoración caso a caso en Mesa de Camas."]
       },
       {title:"Horarios de Traslado",icon:"🚑",
@@ -265,11 +265,11 @@ const protocols = [
         items:[
           {l:"Definición",v:"Infección urinaria tras manipulación reciente (7 días previos) de vía urinaria"},
           {l:"Procedimientos",v:"Colocación de catéter, RTU, cistoscopia, biopsia prostática, etc."},
-          {l:"Valoración",v:"Serán valorados por Urología en Urgencias"},
+          {l:"Valoración",v:"Urología los valora en Urgencias"},
           {l:"Si requiere ingreso",v:"Ingresa a cargo de Urología"},
           {l:"Si plantean alta",v:"Urología gestiona el alta y da explicaciones al paciente/familiares"}
         ],
-        notes:["El facultativo de Urgencias puede ayudar en la elaboración del informe de alta, pero Urología se encarga de dar las explicaciones al paciente y/o familiares."]
+        notes:["El facultativo de Urgencias puede ayudar a redactar el informe de alta. Urología da las explicaciones al paciente y a la familia."]
       },
       {title:"3. ITU Repetición + Dispositivo",icon:"🔁",
         items:[
@@ -282,17 +282,17 @@ const protocols = [
         subs:[
           {title:"→ Manejo inicial en Urgencias",items:[
             {l:"Corrección coagulación",v:"Urgencias se encarga"},
-            {l:"Sonda de 3 luces",v:"Colocación e inicio de lavados"},
+            {l:"Sonda de 3 luces",v:"Colocar la sonda y empezar los lavados"},
             {l:"Aviso inicial",v:"A Urología"},
             {l:"Estancia máxima",v:"48 horas en Urgencias"}
           ]},
           {title:"→ Criterios de ingreso en Urología",items:[
-            {l:"Anemización",v:"+2 puntos Hgb en 48h"},
+            {l:"Anemización",v:"+2 puntos Hgb en 48 h"},
             {l:"Persistencia",v:"Hematuria persistente"},
             {l:"Intervención",v:"Necesidad de intervención quirúrgica"}
           ]}
         ],
-        notes:["Pendiente consensuar con Anestesia posibilidad de cistoscopia previa a ingreso (paso por sala de exploración con sedación y salida a URPA o directamente a planta)."]
+        notes:["Pendiente de consensuar con Anestesia la cistoscopia antes del ingreso (paso por sala de exploración con sedación y salida a URPA o directamente a planta)."]
       },
       {title:"5. Neoplasia de Próstata",icon:"🏥",
         items:[
@@ -352,7 +352,7 @@ const protocols = [
           {l:"SSGG C3",v:"Ext. 857163"},
           {l:"SSGG CB",v:"Ext. 843408"}
         ],
-        notes:["Si el facultativo lo determina → traslado a Hospital de referencia vía SUMMA 112.","Tardes y fines de semana: avisar a seguridad si el espacio está cerrado."]
+        notes:["Si el facultativo lo indica, trasladar al hospital de referencia con SUMMA 112.","Tardes y fines de semana: avisar a seguridad si el espacio está cerrado."]
       },
       {title:"Recursos Materiales — C3",icon:"🧳",tag:"C3",tagC:"#2F3C7E",
         items:[
@@ -373,8 +373,8 @@ const protocols = [
       },
       {title:"Responsabilidades",icon:"👥",
         items:[
-          {l:"Celadores",v:"Acudir al lugar y avisar a contactos designados"},
-          {l:"Supervisión Enfermería",v:"Acudir al lugar. Mantenimiento de mochila de emergencia y DESA"},
+          {l:"Celadores",v:"Acudir al lugar. Avisar a los contactos designados"},
+          {l:"Supervisión Enfermería",v:"Acudir al lugar. Mantener la mochila de emergencia y el DESA"},
           {l:"Facultativos",v:"Acudir al lugar. Cualquier especialista tiene obligación de acudir si es requerido"},
           {l:"Seguridad",v:"Conocer el protocolo. Comunicar incidencia al responsable más cercano. Facilitar acceso a material"}
         ]
@@ -422,8 +422,8 @@ const protocols = [
     sections:[
       {title:"Antes de la huelga",icon:"📅",
         items:[
-          {l:"Paso A",v:"Recibida la convocatoria oficial de RRHH-HULP, el Jefe de Servicio establece los Servicios Mínimos / Guardias de Presencia Física"},
-          {l:"Paso B",v:"Fichero Excel de NO DISPONIBILIDAD actualizado",n:"Responsabilidad del facultativo comunicar con antelación cualquier cambio (libranzas, vacaciones, guardias, etc.)"},
+          {l:"Paso A",v:"Cuando llega la convocatoria oficial de RRHH-HULP, el Jefe de Servicio establece los Servicios Mínimos y las Guardias de Presencia Física"},
+          {l:"Paso B",v:"Mantener actualizado el fichero Excel de NO DISPONIBILIDAD",n:"El facultativo comunica con antelación cualquier cambio: libranzas, vacaciones, guardias"},
           {l:"Paso C",v:"Designación informada por email corporativo",n:"Responder si hay incidencia antes del día previo a la huelga. Sin respuesta = conforme."}
         ]
       },
@@ -466,7 +466,7 @@ const protocols = [
           {l:"Ambulancia",v:"Adjunto solicita ida y vuelta. Administrativo tramita en TSNU / SUMMA"},
           {l:"Llegada LP",v:"Zona de Presálida/Tránsito → celador lleva a consulta o sala de técnicas"},
           {l:"Vuelta",v:"Tras la prueba → Presálida → ambulancia → cama en CB/C3 el mismo día"},
-          {l:"Trazabilidad HCIS",v:"Enfermería traslada en HCIS a pestaña 'GSSU', reservando cama en CB/C3"}
+          {l:"Trazabilidad HCIS",v:"Enfermería traslada en HCIS a la pestaña 'GSSU' y reserva cama en CB/C3"}
         ],
         notes:["Inestabilización en LP: avisar al servicio de origen en Castellana. El paciente permanece SIEMPRE supervisado hasta la llegada del médico responsable. Si ocurre en tránsito → Urgencias LP (GSSU – Sala 6)."]
       },
@@ -487,7 +487,7 @@ const protocols = [
           {l:"Definición",v:"Prueba con sedación o intervencionismo en LP (endoscopia, broncoscopia, biopsia guiada, drenaje…)"},
           {l:"Ambulancia",v:"Adjunto solicita ida y vuelta. Administrativo tramita en TSNU / SUMMA"},
           {l:"Llegada LP",v:"Presálida/Tránsito → Sala de intervencionismo. Pulsera + cita en papel obligatorias"},
-          {l:"Tras la prueba",v:"Paciente a URPA hasta que especialista / anestesista valore estabilidad para el traslado"},
+          {l:"Tras la prueba",v:"Trasladar al paciente a URPA hasta que el especialista o el anestesista valoren si está estable para el traslado"},
           {l:"Vuelta",v:"Administrativo del servicio cierra ambulancia → Presálida → CB/C3 (mismo día o siguiente)"},
           {l:"Trazabilidad HCIS",v:"Pestaña 'TRÁNSITO' → URPA → Tránsito → alta CB/C3"}
         ],
@@ -521,7 +521,7 @@ const protocols = [
         items:[
           {l:"Criterios",v:"Parada cardiorrespiratoria, shock, insuficiencia respiratoria grave, deterioro neurológico agudo"},
           {l:"Acción inmediata",v:"Llamar directamente al 112 (SUMMA). NO esperar a Gestión de Camas"},
-          {l:"Mientras llega SUMMA",v:"Monitorización, soporte vital y tratamiento inicial en CB/C3"},
+          {l:"Mientras llega SUMMA",v:"Monitorizar, dar soporte vital y empezar el tratamiento en CB/C3"},
           {l:"Destino en LP",v:"Box de Reanimación (Urgencias LP) → UCI si procede"}
         ],
         notes:["Paciente crítico = 112 directo. El adjunto en CB/C3 estabiliza mientras llega la UVI móvil."]
@@ -530,7 +530,7 @@ const protocols = [
         items:[
           {l:"Definición",v:"Déficit neurológico focal de instauración brusca en paciente ingresado en CB/C3"},
           {l:"Paso 1",v:"Activar Código Teleictus INMEDIATAMENTE. No esperar a enfermería"},
-          {l:"Paso 2",v:"Contactar con Neurología de guardia en LP (vía centralita LP: 917 27 70 00)"},
+          {l:"Paso 2",v:"Contactar con Neurología de guardia en LP por la centralita: 917 27 70 00"},
           {l:"Paso 3",v:"Neurología LP valora por telemedicina. TAC urgente en CB/C3 si disponible"},
           {l:"Paso 4",v:"Si indicación de tratamiento → SUMMA 112 traslada de forma prioritaria"},
           {l:"Destino",v:"Unidad de Ictus / Neurovascular de LP (trombólisis / trombectomía si candidato)"}
@@ -568,7 +568,7 @@ const protocols = [
             {l:"8",v:"Técnicas no disponibles en CB/C3"}
           ]}
         ],
-        notes:["Los criterios 5 y 6 son los que más afectan a MI. Valorar siempre si la consulta/prueba puede aplazarse o gestionarse por telemedicina. Traslados antes de las 22:00 h — si la ambulancia se retrasa, posponer a la mañana siguiente salvo presión asistencial máxima."]
+        notes:["Los criterios 5 y 6 son los que más afectan a MI. Valorar siempre si la consulta/prueba puede aplazarse o gestionarse por telemedicina. Traslados antes de las 22:00 h. Si la ambulancia se retrasa, posponer a la mañana siguiente salvo presión asistencial máxima."]
       },
       {title:"Directorio telefónico",icon:"📞",
         subs:[
@@ -626,7 +626,7 @@ const protocols = [
       },
       {title:"Ejemplos prácticos",icon:"📋",
         items:[
-          {l:"ETEV + Serología",v:"Paciente en seguimiento por ETEV de origen camerunés → E-consulta a Infecciosas para serologías sin derivación presencial"},
+          {l:"ETEV + Serología",v:"Paciente de origen camerunés en seguimiento por ETEV → E-consulta a Infecciosas para serologías sin derivación presencial"},
           {l:"ANAs + Complemento bajo",v:"Cuadro constitucional con ANAs 1/640 y complemento bajo sin clínica de EAS → ¿Necesita duplicar seguimiento con EAS?"},
           {l:"Colonoscopia + Gammapatía",v:"Gammapatía monoclonal con 5 pólipos adenomatosos → E-consulta a Digestivo: ¿cada cuánto colonoscopia?"}
         ]
@@ -642,7 +642,7 @@ const protocols = [
         items:[
           {l:"Solicitud",v:"A través de la pestaña de interconsultas del servicio implicado (elegir sección en el desplegable)"},
           {l:"Respuesta",v:"Se responde como las IC de paciente ingresado. Se crea anotación y se cierra al resolver"},
-          {l:"Plazo",v:"Respuesta en aproximadamente 72 horas"},
+          {l:"Plazo",v:"Respuesta en unas 72 h"},
           {l:"Resolución",v:"Resolver duda, citar si es necesario ver presencialmente al paciente, o recomendar seguimiento"}
         ]
       },
@@ -663,7 +663,7 @@ const protocols = [
             {l:"",v:"Sin subdivisiones"}
           ]}
         ],
-        notes:["Actualmente no está abierta a otros servicios. Se ampliará de manera progresiva."]
+        notes:["Hoy no está abierta a otros servicios. Se ampliará progresivamente."]
       },
       {title:"Responsables de e-consulta",icon:"👤",
         items:[
@@ -677,7 +677,7 @@ const protocols = [
       {title:"Contenido de la e-consulta",icon:"📝",
         subs:[
           {title:"Datos básicos",items:[
-            {l:"Servicio solicitante",v:"Servicio que realiza la consulta"},
+            {l:"Servicio solicitante",v:"Servicio que hace la consulta"},
             {l:"Médico responsable",v:"Facultativo que solicita"},
             {l:"Paciente",v:"Nombre, edad y sexo"}
           ]},
@@ -776,7 +776,7 @@ const protocols = [
           {l:"2. Interconsulta",v:"Electrónica (HCIS) o telefónica: 850029 (8:00–15:00)"},
           {l:"3. Admisión",v:"Confirmación por escrito/tlf, petición de ingreso en HADO, traslado a HADO"},
           {l:"4. Ingreso",v:"Atención programada y atención urgente"},
-          {l:"5. Alta",v:"Finalización del proceso: alta, reingreso planta o visita SUH"}
+          {l:"5. Alta",v:"Fin del proceso: alta, reingreso en planta o visita a SUH"}
         ]
       },
       {title:"Pacientes subsidiarios de traslado a HADO",icon:"🔄",tag:"TRASLADO",tagC:"#1A7A8A",
@@ -845,7 +845,7 @@ const protocols = [
           {l:"3. Toxicidades del tratamiento",v:"Reacciones inmunomediadas ≥ grado 2, mucositis grave, neutropenia febril con ajuste de ciclos"},
           {l:"4. Recaída confirmada",v:"Recaída confirmada o altamente probable con indicación de terapia sistémica urgente"}
         ],
-        notes:["Si estable y alta en ≤72h → evitar traslado, circuito rápido en consulta.","Si indicación de tratamiento sistémico + problemática social → pasa a cargo de Oncología (valorar traslado individualmente).","Si tratamiento inicial puede ser cirugía → presentar en Comité Multidisciplinar de Tumores."]
+        notes:["Si está estable y el alta se prevé en ≤72 h, evitar el traslado y usar el circuito rápido en consulta.","Si indicación de tratamiento sistémico + problemática social → pasa a cargo de Oncología (valorar traslado individualmente).","Si tratamiento inicial puede ser cirugía → presentar en Comité Multidisciplinar de Tumores."]
       },
       {title:"Mantener en MI (sin traslado)",icon:"🏥",
         items:[
@@ -864,7 +864,7 @@ const protocols = [
       },
       {title:"Requisito previo a IC",icon:"⚠️",pinned:true,
         items:[],
-        notes:["Antes de solicitar la interconsulta, confirmar que el paciente ha sido informado de que se encuentra en proceso diagnóstico de una neoplasia maligna y, cuando proceda, de la existencia de enfermedad diseminada. Si no dispone de esta información, debe constar en la petición."]
+        notes:["Antes de pedir la interconsulta, confirmar que el paciente sabe que está en proceso diagnóstico de una neoplasia maligna y, cuando proceda, que la enfermedad está diseminada. Si el paciente no lo sabe, hacerlo constar en la petición."]
       }
     ]
   },
@@ -940,7 +940,7 @@ const protocols = [
           {l:"Lugar",v:"Biblioteca de Cardiología · 1ª planta H. General · zona Imagen Cardiaca"},
           {l:"Extraordinario",v:"Contactar Dra. L. — 854103"}
         ],
-        notes:["Presentar: endocarditis confirmada con dudas · criterio quirúrgico · decisión multidisciplinar · discrepancia entre servicios · evolución que modifique el plan.","El Comité NO retrasa decisiones urgentes — comunicación directa siempre disponible."]
+        notes:["Presentar: endocarditis confirmada con dudas · criterio quirúrgico · decisión multidisciplinar · discrepancia entre servicios · evolución que modifique el plan.","El Comité no retrasa decisiones urgentes. La comunicación directa está siempre disponible."]
       }
     ]
   },
@@ -978,8 +978,8 @@ const protocols = [
           ]},
           {title:"→ Sospecha diagnóstica nueva (sin familiar conocido)",items:[
             {l:"Sospecha trombofilia",v:"→ Hematología (poco indicada hoy)"},
-            {l:"Sospecha enf. minoritaria",v:"→ Dra. Salgueiro"},
-            {l:"Sospecha enf. muscular",v:"→ Dr. Troncoso"},
+            {l:"Sospecha enf. minoritaria",v:"→ Dra. S."},
+            {l:"Sospecha enf. muscular",v:"→ Dr. T."},
             {l:"Otra patología concreta",v:"→ Petición directa a Genética"}
           ]}
         ]
@@ -1007,9 +1007,9 @@ const protocols = [
     sections:[
       {title:"Ante sospecha: 3 pasos inmediatos",icon:"🚨",pinned:true,items:[],
         notes:[
-          "1 · AÍSLA: distancia >1 m, sin contacto físico. Al paciente: mascarilla quirúrgica + bata impermeable + guantes; que no toque superficies ni abandone el área.",
-          "2 · EPI (tú): bata impermeable, mascarilla FFP2/FFP3, doble par de guantes, gafas estancas. Material en la esclusa de la habitación de aislamiento.",
-          "3 · AVISA (buscas): Referente de Urgencias 857579 + MI-Infecciosas de guardia 859491 (en mañana: Patología Importada 851397). Supervisión de Enfermería: guardia 851121 / mañana 851848 · 851335."
+          "1 · AISLAR: distancia >1 m, sin contacto físico. Al paciente: mascarilla quirúrgica + bata impermeable + guantes; que no toque superficies ni abandone el área.",
+          "2 · PONERSE EL EPI: bata impermeable, mascarilla FFP2/FFP3, doble par de guantes, gafas estancas. Material en la esclusa de la habitación de aislamiento.",
+          "3 · AVISAR (buscas): Referente de Urgencias 857579 + MI-Infecciosas de guardia 859491 (en mañana: Patología Importada 851397). Supervisión de Enfermería: guardia 851121 / mañana 851848 · 851335."
         ]
       },
       {title:"¿Cuándo sospechar?",icon:"❓",tag:"ACTIVAR",tagC:"#C0392B",
@@ -1044,7 +1044,7 @@ const protocols = [
       },
       {title:"Valoración inicial y muestras",icon:"🩸",
         items:[
-          {l:"Valoración",v:"Preferentemente a distancia (teléfono/intercomunicador) con checklist. Entrar solo si es imprescindible explorar."},
+          {l:"Valoración",v:"Valorar a distancia siempre que se pueda, por teléfono o intercomunicador, con checklist. Entrar solo si es imprescindible explorar."},
           {l:"Diferenciales tratables",v:"Fiebre botonosa, Lyme, fiebre recurrente, Debonel/Tibola, tularemia, babesiosis, anaplasmosis"},
           {l:"Extracción",v:"Una única punción para todas las muestras"}
         ],
@@ -1060,7 +1060,7 @@ const protocols = [
           ]}
         ],
         notes:[
-          "Plaquetas para considerar el caso: <150.000/µL, o descenso ≥15% respecto a un previo. En repetición (no antes de 6-8 h; 2-4 h si deterioro rápido) también vale una caída absoluta ≥50.000/µL.",
+          "Plaquetas para considerar el caso: <150.000/µL, o descenso ≥15% respecto a un previo. En repetición (no antes de 6 a 8 h; 2 a 4 h si el deterioro es rápido) también vale una caída absoluta ≥50.000/µL.",
           "NO coagulación (citrato); NO gasometría en los analizadores de la propia Urgencia."
         ]
       },
@@ -1110,9 +1110,9 @@ const protocols = [
     sections:[
       {title:"3 errores a evitar en Urgencias",icon:"⚠️",pinned:true,items:[],
         notes:[
-          "1 · NO HAY QUE vacunar mordeduras de perro o gato ocurridas en España: habitualmente no requieren profilaxis (España libre de rabia terrestre desde 1978). Excepciones: Ceuta/Melilla, animal importado o no disponible para observación, comportamiento anormal.",
-          "2 · NO HAY QUE OLVIDAR ADMINISTRAR la inmunoglobulina en exposición categoría III en no vacunados (murciélago en España, mamífero potencialmente transmisor fuera de España). Poner solo la vacuna es un error.",
-          "3 · Inmunoglobulina bien puesta: máx 20 UI/kg; infiltrar SOLO el volumen que quepa con seguridad en y alrededor de las heridas; el sobrante NO se pone IM en otra zona. Prevé los viales (heridas pequeñas-medianas: <2 viales de 300 UI). Farmacia ha añadido una nota aclaratoria en la prescripción.",
+          "1 · No vacunar las mordeduras de perro o gato ocurridas en España: habitualmente no requieren profilaxis (España libre de rabia terrestre desde 1978). Excepciones: Ceuta/Melilla, animal importado o no disponible para observación, comportamiento anormal.",
+          "2 · Administrar la inmunoglobulina en toda exposición de categoría III en no vacunados (murciélago en España, mamífero potencialmente transmisor fuera de España). Poner solo la vacuna es un error.",
+          "3 · Inmunoglobulina bien puesta: máximo 20 UI/kg; infiltrar SOLO el volumen que quepa con seguridad en y alrededor de las heridas; el sobrante NO se pone IM en otra zona. Prever los viales: las heridas pequeñas y medianas suelen necesitar menos de 2 viales de 300 UI. Farmacia ha añadido una nota aclaratoria en la prescripción.",
           "Ante cualquier duda de indicación, dosis o administración: Enf. Tropicales busca 851397 (8-15h L-V) o Infecciosas de guardia."
         ]
       },
@@ -1169,7 +1169,7 @@ const protocols = [
         subs:[
           {title:"→ NO vacunado previamente",items:[
             {l:"Inmunoglobulina",v:"Solo si categoría III"},
-            {l:"Vacuna IM",v:"Días 0, 3, 7 y 14-21 (4 dosis)"},
+            {l:"Vacuna IM",v:"Días 0, 3, 7 y 14 a 21 (4 dosis)"},
             {l:"Alternativa ID",v:"2 dosis intradérmicas los días 0, 3 y 7"}
           ]},
           {title:"→ Previamente vacunado",items:[
@@ -1196,7 +1196,7 @@ const protocols = [
           {l:"Notificar sospecha de caso",v:"Salud Pública <24h: 91 370 08 88 (8-15h) / 061 (resto)"}
         ],
         notes:[
-          "Ya NO es necesario notificar a Salud Pública la administración de profilaxis posexposición; sí la sospecha de caso humano o animal (en <24h).",
+          "Ya NO es necesario notificar a Salud Pública la administración de profilaxis posexposición; sí la sospecha de caso humano o animal, en menos de 24 h.",
           "Vacunación internacional pediátrica: 91 727 7201."
         ]
       }
@@ -1253,8 +1253,8 @@ const protocols = [
         items:[
           {l:"Ubicación",v:"Consultas ambulantes de Urgencias"},
           {l:"TAC sin sangrado",v:"Alta a domicilio con recomendaciones"},
-          {l:"Crisis postraumática",v:"Sala de observación 8-12 h + IC a NEUROLOGÍA"},
-          {l:"Síntomas de conmoción",v:"Sala de sillones 8-12 h + IC a NEUROLOGÍA"},
+          {l:"Crisis postraumática",v:"Sala de observación 8 a 12 h, más IC a NEUROLOGÍA"},
+          {l:"Síntomas de conmoción",v:"Sala de sillones 8 a 12 h, más IC a NEUROLOGÍA"},
           {l:"Intoxicación por depresores del SNC",v:"Observación hasta que desaparezcan los síntomas de intoxicación"},
           {l:"Anticoagulado o antiagregado",v:"Mismo manejo. Con TAC normal, alta. NO se recomienda modificar el tratamiento de base",n:"Queda a criterio del responsable según riesgo/beneficio. Serie del centro: >9.000 TCE leves con TAC normal, incluidos anticoagulados y antiagregados, sin complicaciones en 24 h"},
           {l:"Patología neurológica de base",v:"Preguntar el estado basal a familia o técnicos. GCS bajo basal y sin cambios: manejo como TCE leve. Si hay duda entre basal y TCE: TAC; sin sangrado, alta"}
@@ -1326,7 +1326,7 @@ const protocols = [
           {l:"Acompañado",v:"Al menos durante las primeras 24 h"},
           {l:"Golpe con hinchazón",v:"Hielo envuelto en un paño; si aumenta pese a ello, volver al hospital"},
           {l:"Dieta",v:"Según apetencia. Sin alcohol ni fármacos que produzcan sueño"},
-          {l:"Suturas",v:"Revisión en su centro de salud en 3-4 días"},
+          {l:"Suturas",v:"Revisión en su centro de salud en 3 a 4 días"},
           {l:"Antitetánica",v:"Si se ha administrado, consultar con Atención Primaria"}
         ],
         subs:[
